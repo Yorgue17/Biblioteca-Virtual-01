@@ -1,0 +1,401 @@
+﻿
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ========== ENCABEZADO ========== */
+.site-header {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+.site-titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.site-subtitulo {
+    font-size: 0.95rem;
+    opacity: 0.8;
+    margin-top: 4px;
+}
+
+/* ========== MENÚ ========== */
+.site-nav {
+    background-color: #25527a;
+    padding: 10px 40px;
+}
+
+.nav-lista {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+    .nav-lista a {
+        color: white;
+        text-decoration: none;
+        font-size: 0.95rem;
+        padding: 6px 12px;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+    }
+
+        .nav-lista a:hover {
+            background-color: #1a3c5e;
+        }
+
+/* ========== CONTENIDO PRINCIPAL ========== */
+.site-contenido {
+    flex: 1;
+    max-width: 960px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ========== PIE DE PÁGINA ========== */
+.site-footer {
+    background-color: #1a3c5e;
+    color: #ccc;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+    .site-footer strong {
+        color: white;
+    }
+
+/* ========== BOTONES ========== */
+.btn-primario {
+    background-color: #1a3c5e;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-primario:hover {
+        background-color: #25527a;
+    }
+
+.btn-peligro {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-peligro:hover {
+        background-color: #e74c3c;
+    }
+
+/* ========== MENSAJES ========== */
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    animation: fadeIn 0.4s ease;
+}
+
+.mensaje-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    animation: fadeIn 0.4s ease;
+}
+
+/* ========== ANIMACIÓN FADE IN ========== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* ========== FORMULARIO ========== */
+.pagina-titulo {
+    font-size: 1.5rem;
+    color: #1a3c5e;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1a3c5e;
+    padding-bottom: 8px;
+}
+
+.formulario-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 520px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+    .campo-grupo label {
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #1a3c5e;
+    }
+
+.campo-input {
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+}
+
+    .campo-input:focus {
+        border-color: #25527a;
+        outline: none;
+    }
+
+.campo-error {
+    color: #c0392b;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+
+
+
+/* ========== BARRA DE BÚSQUEDA ========== */
+.barra-busqueda {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.btn-secundario {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-secundario:hover {
+        background-color: #5a6268;
+    }
+
+/* ========== TABLA GRIDVIEW ========== */
+.tabla-libros {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tabla-encabezado th {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.tabla-fila td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+.tabla-fila-alterna td {
+    background-color: #f8f9fa;
+    padding: 10px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+.tabla-vacia td {
+    padding: 20px;
+    text-align: center;
+    color: #999;
+    font-style: italic;
+}
+
+.btn-detalle {
+    background-color: #25527a;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-detalle:hover {
+        background-color: #1a3c5e;
+    }
+
+
+/* ========== DETALLE DEL LIBRO ========== */
+.detalle-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 520px;
+    animation: fadeIn 0.4s ease;
+}
+
+.detalle-campo {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+    .detalle-campo:last-of-type {
+        border-bottom: none;
+    }
+
+.detalle-etiqueta {
+    font-weight: 600;
+    color: #1a3c5e;
+    width: 180px;
+    flex-shrink: 0;
+}
+
+.detalle-valor {
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.detalle-acciones {
+    margin-top: 24px;
+}
+
+
+
+/* ========== PÁGINA DE INICIO DEFAULT ========== */
+.inicio-bienvenida {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.5s ease;
+}
+
+.inicio-titulo {
+    font-size: 1.7rem;
+    color: #1a3c5e;
+    margin-bottom: 12px;
+}
+
+.inicio-descripcion {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ========== TARJETAS ========== */
+.inicio-tarjetas {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    width: 260px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 0.5s ease;
+}
+
+    .tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+
+.tarjeta-icono {
+    font-size: 2.5rem;
+    margin-bottom: 14px;
+}
+
+.tarjeta-titulo {
+    font-size: 1.1rem;
+    color: #1a3c5e;
+    margin-bottom: 10px;
+}
+
+.tarjeta-descripcion {
+    color: #666;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.tarjeta-btn {
+    display: inline-block;
+    background-color: #1a3c5e;
+    color: white;
+    text-decoration: none;
+    padding: 9px 22px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+    .tarjeta-btn:hover {
+        background-color: #25527a;
+    }

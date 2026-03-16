@@ -1,0 +1,47 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="Biblioteca_Virtual.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Virtual</title>
+
+    <%-- Estilos propios del proyecto --%>
+    <link href="~/Estilos/estilos.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <%-- ========== ENCABEZADO ========== --%>
+        <header class="site-header">
+            <div class="header-contenido">
+                <h1 class="site-titulo">📚 Biblioteca Virtual</h1>
+                <p class="site-subtitulo">Sistema de gestión de libros</p>
+            </div>
+        </header>
+
+        <%-- ========== MENÚ DE NAVEGACIÓN ========== --%>
+        <nav class="site-nav">
+            <ul class="nav-lista">
+                <li><a href="<%= ResolveUrl("~/Default.aspx") %>">Inicio</a></li>
+                <li><a href="<%= ResolveUrl("~/biblioteca/registrar") %>">Registrar Libro</a></li>
+                <li><a href="<%= ResolveUrl("~/biblioteca/consultar") %>">Consultar Libros</a></li>
+            </ul>
+        </nav>
+
+        <%-- ========== CONTENIDO PRINCIPAL ========== --%>
+        <main class="site-contenido">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+
+        <%-- ========== PIE DE PÁGINA ========== --%>
+        <footer class="site-footer">
+            <p>Biblioteca Virtual &copy; 2025 | Programación III — UISIL</p>
+            <p>Desarrollado por: <strong>[YORDANY - ARLETTE]</strong></p>
+        </footer>
+
+        <script src="<%= ResolveUrl("~/JS/scripts.js") %>"></script>
+
+    </form>
+</body>
+</html>
